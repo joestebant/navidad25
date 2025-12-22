@@ -1,10 +1,17 @@
 "use client";
 import { useState } from 'react';
 import { songs } from './data/songs';
+interface Song {
+  id: string;
+  title: string;
+  category: string;
+  content: string;
+}
 
 export default function SongbookApp() {
   const [search, setSearch] = useState("");
-  const [selectedSong, setSelectedSong] = useState(null);
+  // 2. Ajustamos el estado para aceptar el tipo Song
+  const [selectedSong, setSelectedSong] = useState<Song | null>(null);
   const [fontSize, setFontSize] = useState(18);
 
   const filteredSongs = songs.filter(song =>
@@ -102,13 +109,13 @@ export default function SongbookApp() {
               <button onClick={() => setFontSize(Math.min(42, fontSize + 2))} className="text-xl font-bold px-2 text-emerald-400 active:scale-125 transition-transform">A+</button>
             </div>
           </div>
-          
+
           <div className="flex-1 overflow-y-auto p-8 md:p-16">
             <div className="max-w-xl mx-auto">
               <h2 className="text-3xl md:text-5xl font-black mb-10 border-l-4 border-red-600 pl-6 leading-tight">
                 {selectedSong.title}
               </h2>
-              <div 
+              <div
                 className="text-slate-200 transition-all duration-200"
                 style={{ fontSize: `${fontSize}px` }}
               >
