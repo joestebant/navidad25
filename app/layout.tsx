@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Navidad 2025 · Coro IMPCH Villa Alemana",
+  title: "Navidad · 24 de diciembre · IMPCH Villa Alemana",
   description: "Cancionero del coro de Navidad 2025 - IMPCH Villa Alemana",
 };
 

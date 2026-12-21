@@ -60,8 +60,9 @@ export default function SongbookApp() {
       {/* Header Estilo Elegante */}
       <header className="sticky top-0 z-30 backdrop-blur-md bg-[#3D0C0C]/90 border-b border-[#D4AF37]/20 px-6 py-8 text-center">
         <h1 className="text-4xl font-extrabold tracking-tight bg-gradient-to-r from-[#D4AF37] via-[#F9E27D] to-[#D4AF37] bg-clip-text text-transparent mb-2">
-          Navidad 2025
+          Navidad
         </h1>
+        <p className="text-[#F9E27D] text-lg font-semibold mb-1">24 de diciembre</p>
         <p className="text-[#D4AF37]/70 text-sm font-medium uppercase tracking-[0.3em] mb-6">IMPCH Villa Alemana</p>
 
         <div className="max-w-md mx-auto relative group">
