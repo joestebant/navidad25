@@ -32,9 +32,46 @@ Su rostro y el cielo heredar.`
   },
   {
     id: '347',
-    title: 'Himno 347 - En horas tristes',
+    title: 'Himno 347 - En horas tristes de dolor',
     category: 'Himnos',
-    content: `Letra pendiente.`
+    content: `En horas tristes de dolor
+fuiste mi amparo, gran Señor;
+todo aquel que en ti creerá
+aunque esté muerto, ¡vivirá!
+Clamé a ti, en mi ansiedad,
+convalecí de enfermedad;
+porque tu brazo de poder
+restituyó mi triste ser.
+
+Estrofa 2:
+Por valle obscuro al cruzar
+mi senda hubiste iluminar;
+si abandonado me encontré,
+mi fiel vanguardia el Señor fue.
+Con su bandera él me cubrió,
+mis enemigos ahuyentó:
+mi sed ardiente hubo calmar
+y mis heridas, cicatrizar.
+
+Estrofa 3:
+Ungiste el lecho del dolor,
+Jesús, mi buen consolador;
+aunque en el mundo y sin hogar,
+mas el Señor me ha de auxiliar.
+En negra noche y tempestad;
+todo lo calma con claridad;
+la copa amarga como hiel
+la torna dulce, cual la miel.
+
+Estrofa 4:
+En fuerte, recio vendaval
+en densa noche abismal,
+en la audaz persecución,
+en todo, es Dios mi protector.
+Mi honra es a él servir
+y mi promesa fiel cumplir;
+pues, mis gemidos y lágrimas
+serán cambiados, en un cantar.`
   },
   {
     id: 'ofrenda-mix',
