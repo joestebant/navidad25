@@ -31,85 +31,80 @@ Entonces a la gloria iremos para ver
 Su rostro y el cielo heredar.`
   },
   {
-    id: '279',
-    title: 'Himno 279 - Hubo uno',
+    id: '347',
+    title: 'Himno 347 - En horas tristes',
     category: 'Himnos',
-    content: `Hubo uno que quiso por mí padecer
-Y morir por mi alma salvar
-El camino más cruel a la cruz recorrer
-Para así mis pecados lavar.
-
-Coro:
-En la cruz, en la cruz mis pecados lavó
-Cuando quiso por mí padecer
-Con angustia en la cruz, fue benigno jesús
-Que por siempre mis culpas borró.
-
-Estrofa 2:
-Él es tierno y amante cual nadie lo fue
-Pues convierte al infiel corazón
-Y por esa paciencia y ternura yo sé
-Que soy libre de condenación.
-
-Estrofa 3:
-Es mi anhelo constante a cristo seguir
-Mi camino su ejemplo marcó
-Y por darme la vida él quiso morir
-En la cruz mis pecados lavó.`
+    content: `Letra pendiente.`
   },
   {
     id: 'ofrenda-mix',
     title: 'Mix: Ofrenda',
     category: 'Ofrenda',
-    content: `[ Por siempre te alabaré ]
+    content: `[ Jesús te quiere ayudar ]
 
-Yo solo quiero alabar tu nombre
-Yo solo quiero decir cuanto te amo
-Ya que tu has sido en los momentos mas dificiles
-Mas que un amigo tu, lo has sido todo
-
-Yo solo quiero darte la gloria
-Reconociendo que sin ti nada soy
-Dejaste tu trono para salvarme
-Para darme vida eterna
-Es por eso que yo quiero alabarte
+No eres feliz, te diste cuenta
+Y andas por ahí
+Buscando la manera de olvidar, de olvidar
+Puedo entender que no te ha sido fácil comprender
+Que sólo en Cristo tienes el amor, el amor
 
 Coro:
-Y estoy aquí para adorar al que vive en mi
-Al que cambio mi vida y me ha hecho feliz
-Con toda el alma agradeceré
-El amor que has tenido para mi
-Su nombre yo alabaré, a él exaltaré
-Porque no hay nadie que me ame como él
-Te alabaré, te exaltaré mi dios
+Y vas perdido entre las tinieblas
+No puedes caminar
+Y llevas en tu cuerpo mil cadenas
+Escúchame, detén tu andar
+Jesús te quiere ayudar
 
-Yo solo quiero por siempre amarte
-Con todo mi corazon te alabaré señor
-Como los angeles tambien te alabaré
-Y tu nombre adoraré
-Toda la gloria es para ti mi salvador
+[ Yo tengo un nuevo amor ]
 
-[ Yo te alabaré ]
+Tengo un nuevo amor
+Jamás imaginé poder hallar
+A quien le dio a mi vida
+Una razón para amar
+Jesús es mi amor
+Y más que amor siempre será
 
-Hoy dia vi nuevamente esa cruz
-Y esta vacia porque vive mi jesus
-Esta aquí tu no lo ves
-Pero lo siento muy dentro de mi ser
+Yo tengo un nuevo amor
+El corazón me late sin parar
+Hay uno que me ha dicho
+Te amo de verdad
+Jesús es mi amor
+Y más que amor, mi dulce paz
+
+[ Baja a Dios de las nubes ]
+
+Baja a Dios de las nubes
+Llévalo a la fábrica donde tú trabajas
+Quita a Dios del madero
+Y grábalo dentro de tu corazón
+Saca a Dios de los templos
+Donde lo encerraron hace tantos años
+Déjalo libre en las plazas
+Y también en el mercado del pueblo
 
 Coro:
-Yo te alabare con todo mi corazon
-Porque jesus me dio la salvacion
-La gloria es para jesus
-Aleluya al cordero de dios
-Está aquí lo siento en mi corazon
-Esta aquí el dios de la salvacion
-Esta aquí dentro de mi
-Esta aquí, esta aquí, esta aqui
+Porque Dios no es un Dios muerto
+Y si pensáis que Él está muerto
+Equivocados, equivocados
+Equivocados estáis
 
-Hoy yo clamé jesus respondió
-Y mis pecados y tristezas se llevo
-Se llevó
-Y me llenó de su poder
-Y hoy lo siento muy dentro de mi ser`
+[ Anoche soñé ]
+
+Anoche soñé con el día final
+Ese día pronto llegará
+Allí los creyentes que se levantarán
+Al oír la trompeta sonar
+
+Coro:
+Veo en gloria bajando al Salvador
+Ángeles van anunciando la redención
+Siento alegría en mi alma
+Al verme subiendo
+Con los salvados por Cristo a su mansión
+
+Los que quedaron confundidos están
+La ciencia no lo puede explicar
+Los que decían creer lamentándose están
+Porque el tiempo de la gracia terminó`
   }
 ];
